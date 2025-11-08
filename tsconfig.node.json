@@ -1,0 +1,26 @@
+// Basic rules which need to be followed by all js files while compiling the ts files, tells how to behave to js files.
+
+/* NODE SETUP */
+
+{
+  "compilerOptions": {
+    "target": "ES2022",   // tells which version of js to use: "ES2022" is the version or standard to be followed by js files whiel compiling ts files
+    "lib": ["ES2023"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+
+    /* Bundler mode */   // processes project files and loads them to the browser easily
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+
+    /* Linting */   // analyses source code and identifies the problems and helps in maintaining code consistency
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  "include": ["vite.config.ts"]
+}

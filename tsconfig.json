@@ -1,0 +1,10 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ]
+}
+
+// Tells how to compile the ts files
+// Split into more files like tsconfig.node.jsson and tsconfig.app.json for big projects like Vite 

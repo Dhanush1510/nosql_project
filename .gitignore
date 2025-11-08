@@ -1,0 +1,28 @@
+# Logs - Lists all log files
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files - local information specific to our system, so need not be shared to Git
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.env
+
+# This file says which files or informations need not be shared to Git as the data is either confidential or not necessary to be pushed and committed
+# Basically this file maes sure only the essential source code are being sent to Git and not anything else
